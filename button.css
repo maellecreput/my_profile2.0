@@ -1,0 +1,12 @@
+.btn-pink {
+  background-color: #c94f7c;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.btn-pink:hover {
+  background-color: darkred;
+  color: white;
+}
